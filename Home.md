@@ -1,3 +1,4 @@
+# Liquibase Hibernate Extension
 This Liquibase extension lets you use your Hibernate configuration as a comparison database for diff, diffChangeLog and generateChangeLog. 
 
 ## Normal workflow using this extension is:
