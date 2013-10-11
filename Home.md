@@ -4,9 +4,9 @@ This Liquibase extension lets you use your Hibernate configuration as a comparis
 ## Normal workflow using this extension is:
 
 1. Edit your Hibernate mapped classes as needed (add and remove classes and attributes)
-1. Run liquibase --changeLogFile=YOUR_FILE.xml --databaseUrl=hibernate:yourconfig.xml --comparisonUrl=jdbc:yourdatabase 
-1. Check that the modified YOUR_FILE.xml does what you expect, edit it if it does not
-1. Run liquibase --changeLogFile=YOUR_FILE.xml --databaseUrl=jdbc:yourdatabase diffChangeLog
+1. Run _liquibase --changeLogFile=changelog.xml --url=jdbc:yourdatabase --referenceUrl=hibernate:classic:path/to/hibernate.cfg.xml diffChangeLog_
+1. Check that the modified changelog.xml does what you expect, edit it if it does not
+1. Run _liquibase --changeLogFile=changelog.xml --url=jdbc:yourdatabase update_
 1. Repeat
 
 If you specify an existing changeLogFile, each run of diffChangeLog will append to the file.
