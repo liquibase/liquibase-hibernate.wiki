@@ -22,7 +22,7 @@ What makes Liquibase different is that it does not figure out changes based on s
 
 ## Usage
 
-Once installed, the liquibase-hibernate integration allows you to treat your hibernate configuration and classes like any other database by using a special connection url syntax.
+Once installed (see below), the liquibase-hibernate integration allows you to treat your hibernate configuration and classes like any other database by using a special connection url syntax.
 
 Three styles of connection URLs are supported:
 
@@ -72,9 +72,13 @@ Any properties defined in the URL will override parameters set in the standard c
 
 Simply download the liquibase-hibernate jar from the [release page](https://github.com/liquibase/liquibase-hibernate/releases) and add it to your classpath. You can also add a dependency through Maven (group: org.liquibase.ext, artifact liquibase-hibernate3 or liquibase-hibernate4)
 
+If you are using the command line version of Liquibase, you simply have to add the liquibase-hibernate[3|4].jar file to the LIQUIBASE_HOME/lib directory.
+
 ## Compatiblity
 
 The Liquibase-Hibernate extension requires Liquibase 3.0.6+ and Java 1.6+. Use liquibase-hibernate3.jar or liquibase-hibernate4.jar depending on your hibernate version.
+
+This extension can be used with any method of running Liquibase (command line, Maven, Ant, etc.)
 
 ## Project Interaction
 
