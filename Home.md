@@ -66,7 +66,11 @@ For all url styles, you can specify hibernate parameters using URL-style format 
 
     hibernate:classic:com/example/hibernate.cfg.xml?hibernate.ejb.naming_strategy=org.hibernate.cfg.ImprovedNamingStrategy
 
-Any properties defined in the URL will override parameters set in the standard configuration file(s).
+Any properties defined in the URL will override parameters set in the standard configuration file(s). The ff. parameters are supported:
+
+* dialect: the dialect use for generating the proper SQL
+* hibernate.ejb.naming_strategy: the naming convention of database objects and schema elements
+* hibernate.enhanced_id: set to true to enable `hibernate.id.new_generator_mappings`, table id generator ([@TableGenerator](http://docs.oracle.com/javaee/6/api/javax/persistence/TableGenerator.html)) will use this parameter to determine the appropriate schema
 
 ## Installation
 
