@@ -60,17 +60,25 @@ Database URL Examples:
     hibernate:spring:com.example?dialect=org.hibernate.dialect.MySQL5Dialect
     hibernate:spring:com.example.employee,com.example.auction?dialect=org.hibernate.dialect.MySQL5Dialect
 
+#### Spring Boot
+
+Spring Boot uses its own Hibernate naming strategies, so to get Liquibase to use these they need to be specified in the database URL. The following is for Hibernate 5:
+
+    hibernate:spring:com.example?dialect=org.hibernate.dialect.MySQL5Dialect&hibernate.physical_naming_strategy=org.springframework.boot.orm.jpa.hibernate.SpringPhysicalNamingStrategy&hibernate.implicit_naming_strategy=org.springframework.boot.orm.jpa.hibernate.SpringImplicitNamingStrategy
+
 ## URL Parameters
 
 For all url styles, you can specify hibernate parameters using URL-style format such:
 
     hibernate:classic:com/example/hibernate.cfg.xml?hibernate.ejb.naming_strategy=org.hibernate.cfg.ImprovedNamingStrategy
 
-Any properties defined in the URL will override parameters set in the standard configuration file(s). The ff. parameters are supported:
+Any properties defined in the URL will override parameters set in the standard configuration file(s). The following parameters are supported:
 
 * dialect: the dialect use for generating the proper SQL
 * hibernate.ejb.naming_strategy: the naming convention of database objects and schema elements
 * hibernate.enhanced_id: set to true to enable `hibernate.id.new_generator_mappings`, table id generator ([@TableGenerator](http://docs.oracle.com/javaee/6/api/javax/persistence/TableGenerator.html)) will use this parameter to determine the appropriate schema
+* hibernate.physical_naming_strategy: Hibernate5 physical naming strategy
+* hibernate.logical_naming_strategy: Hibernate5 logical naming strategy
 
 ## Installation
 
