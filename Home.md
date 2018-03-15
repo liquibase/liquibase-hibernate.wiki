@@ -78,7 +78,7 @@ Any properties defined in the URL will override parameters set in the standard c
 * hibernate.ejb.naming_strategy: the naming convention of database objects and schema elements
 * hibernate.enhanced_id: set to true to enable `hibernate.id.new_generator_mappings`, table id generator ([@TableGenerator](http://docs.oracle.com/javaee/6/api/javax/persistence/TableGenerator.html)) will use this parameter to determine the appropriate schema
 * hibernate.physical_naming_strategy: Hibernate5 physical naming strategy
-* hibernate.logical_naming_strategy: Hibernate5 logical naming strategy
+* hibernate.implicit_naming_strategy: Hibernate5 implicit naming strategy
 
 ## Installation
 
