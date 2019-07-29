@@ -82,15 +82,15 @@ Any properties defined in the URL will override parameters set in the standard c
 
 ## Installation
 
-Simply download the liquibase-hibernate jar from the [release page](https://github.com/liquibase/liquibase-hibernate/releases) and add it to your classpath. You can also add a dependency through Maven (group: org.liquibase.ext, artifact liquibase-hibernate3 or liquibase-hibernate4)
+Simply download the liquibase-hibernate jar from the [release page](https://github.com/liquibase/liquibase-hibernate/releases) and add it to your classpath. You can also add a dependency through Maven (group: org.liquibase.ext, artifact liquibase-hibernate3, liquibase-hibernate4 or liquibase-hibernate5)
 
-If you are using the command line version of Liquibase, you simply have to add the liquibase-hibernate[3|4].jar file to the LIQUIBASE_HOME/lib directory.
+If you are using the command line version of Liquibase, you simply have to add the liquibase-hibernate[3|4|5].jar file to the LIQUIBASE_HOME/lib directory.
 
 ## Compatiblity
 
 The Liquibase-Hibernate extension requires Liquibase 3.0.6+ and Java 1.6+. Use liquibase-hibernate3.jar or liquibase-hibernate4.jar depending on your hibernate version.
 
-This extension can be used with any method of running Liquibase (command line, Maven, Ant, etc.)
+This extension can be used with any method of running Liquibase (command line, Gradle, Maven, Ant, etc.)
 
 ## Project Interaction
 
