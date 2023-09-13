@@ -49,7 +49,7 @@ Database URL Examples:
 
 ### hibernate:spring
 
-The hibernate spring URL allows you to either reference your a bean within a spring config or specify a comma separated list of package containing hibernate or javax.persistence annotated classes to use. Spring is a required dependency, even if you are listing a package and not a spring class.
+The hibernate spring URL allows you to either reference your bean within a spring config or specify a comma separated list of packages containing hibernate or javax.persistence annotated classes to use. Spring is a required dependency, even if you are listing a package and not a spring class.
 
 * If you are defining a spring config file, bean is a required URL parameter.
 * If you are defining a package to scan, dialect is a required URL parameter.
