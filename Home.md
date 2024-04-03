@@ -28,7 +28,7 @@ Three styles of connection URLs are supported:
 
 ### hibernate:classic
 
-The hibernate classic URL allows you to either reference your hibernate config XML file or specify a class name that implements [liquibase/ext/hibernate/customfactory/CustomClassicConfigurationFactory](https://github.com/liquibase/liquibase-hibernate/blob/master/src/main/java/liquibase/ext/hibernate/customfactory/CustomClassicConfigurationFactory.java)
+The hibernate classic URL allows you to reference your hibernate config XML file.
 
 Database URL Examples:
 
