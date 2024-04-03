@@ -88,7 +88,7 @@ If you are using the command line version of Liquibase, you simply have to add t
 
 ## Compatiblity
 
-The Liquibase-Hibernate extension requires Liquibase 3.0.6+ and Java 1.6+. Use liquibase-hibernate3.jar or liquibase-hibernate4.jar depending on your hibernate version.
+Use liquibase-hibernate5.jar or liquibase-hibernate6.jar depending on your hibernate version.
 
 This extension can be used with any method of running Liquibase (command line, Gradle, Maven, Ant, etc.)
 
